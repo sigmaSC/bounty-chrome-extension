@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Bounty Earnings Tracker",
+  "version": "1.0.0",
+  "description": "Track your bounty earnings across multiple wallet addresses with trend charts and dark mode",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon48.png"
+  },
+  "icons": {
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

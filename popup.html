@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>Bounty Tracker</h1>
+    <button id="themeBtn" title="Toggle dark/light mode">☀</button>
+  </header>
+  <div id="walletInput">
+    <input id="addrIn" placeholder="0x... wallet address" spellcheck="false"/>
+    <button id="addBtn">Add</button>
+  </div>
+  <div id="stats">
+    <div class="stat"><span id="totalEarned">$0.00</span><label>Total Earned</label></div>
+    <div class="stat"><span id="totalPending">0</span><label>Pending</label></div>
+    <div class="stat"><span id="totalBounties">0</span><label>Bounties</label></div>
+  </div>
+  <div id="chartWrap"><canvas id="chart" width="360" height="140"></canvas></div>
+  <div id="walletList"></div>
+  <div id="status"></div>
+</div>
+<script src="popup.js"></script>
+</body>
+</html>
